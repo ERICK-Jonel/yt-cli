@@ -7,19 +7,14 @@ name = "yt-cli-minimal"
 version = "1.0.0"
 description = "Buscador y reproductor minimalista de YouTube por Terminal"
 readme = "README.md"
-requires-python = ">=3.8"
+requires-python = ">=3.10"
 dependencies = [
-    "yt-dlp",
-    "rich>=13.0.0",
-]
-classifiers = [
-    "Programming Language :: Python :: 3",
-    "License :: OSI Approved :: MIT License",
-    "Operating System :: POSIX :: Linux",
+    "yt-dlp>=2026.01.01",
 ]
 
 [project.scripts]
 yt-cli = "yt_cli.main:main"
 
 [tool.setuptools.packages.find]
+where = ["."]
 include = ["yt_cli*"]
